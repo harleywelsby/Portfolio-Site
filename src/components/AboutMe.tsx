@@ -55,7 +55,7 @@ function AboutMe() {
               <br />
               {`I'm a `}
               <OrangeHighlight>Full-Stack Software Engineer</OrangeHighlight>
-              {` based in Wellington, New Zealand.`}
+              {` based in Aotearoa New Zealand.`}
               <br />
               <br />
               {`I'm passionate about designing and developing `}
