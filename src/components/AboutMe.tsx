@@ -16,7 +16,7 @@ function AboutMe() {
             <br />
             {`I'm a `}
             <OrangeHighlight>Full-Stack Web Developer</OrangeHighlight>
-            {` based in Wellington, New Zealand.`}
+            {` based in Aotearoa New Zealand.`}
           </WelcomeText>
           <ImageWrapper>
             <ProfilePicImage src="ProfilePic.webp" alt="Profile picture" />
